@@ -1,0 +1,138 @@
+@import "tailwindcss";
+
+/* ===== Theme ===== */
+
+:root {
+  --background: #f5f7fb;
+  --foreground: #1f2937;
+}
+
+body{
+  background: linear-gradient(135deg,#dbeafe,#e9d5ff,#fbcfe8);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+  min-height:100vh;
+  margin:0;
+}
+
+/* ===== Navbar ===== */
+
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:14px 40px;
+  background:white;
+  box-shadow:0 2px 8px rgba(0,0,0,0.08);
+}
+
+.nav-left a{
+  margin-right:20px;
+  text-decoration:none;
+  color:#374151;
+  font-weight:500;
+  transition:0.2s;
+}
+
+.nav-left a:hover{
+  color:#3b82f6;
+}
+
+.nav-right a{
+  margin-left:15px;
+  text-decoration:none;
+  color:#374151;
+}
+
+.nav-right a:last-child{
+  background:#3b82f6;
+  color:white;
+  padding:6px 14px;
+  border-radius:6px;
+}
+
+/* ===== Main Content (จัดกลาง) ===== */
+
+.main-container{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  margin-top:60px;
+}
+
+/* ===== Todo Box ===== */
+
+.todo-container{
+  background:white;
+  padding:30px;
+  width:420px;
+  border-radius:12px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* input + button */
+
+.todo-top{
+  display:flex;
+  gap:10px;
+}
+
+.todo-input{
+  border:1px solid #e5e7eb;
+  padding:10px;
+  flex:1;
+  border-radius:8px;
+}
+
+.todo-input:focus{
+  outline:none;
+  border-color:#3b82f6;
+}
+
+/* button */
+
+.todo-button{
+  background:#3b82f6;
+  color:white;
+  border:none;
+  padding:10px 16px;
+  border-radius:8px;
+  cursor:pointer;
+  transition:0.2s;
+}
+
+.todo-button:hover{
+  background:#2563eb;
+}
+
+/* ===== Todo List ===== */
+
+.todo-list{
+  background:#f9fafb;
+  padding:20px;
+  margin-top:20px;
+  border-radius:10px;
+}
+
+.todo-list ul{
+  list-style-type:disc;
+  padding-left:20px;
+}
+
+.todo-list li{
+  margin:8px 0;
+  padding:6px 0;
+  border-bottom:1px solid #eee;
+}
+
+/* ===== Footer ===== */
+
+.footer{
+  margin-top:40px;
+  border-top:1px solid #ddd;
+  padding:15px;
+  text-align:center;
+  background:white;
+  font-size:14px;
+  color:#6b7280;
+}
